@@ -1,11 +1,11 @@
 #The Twitterer Class
 The Twitterer class starts like this:
 
-
     include Mongoid::Document
     embeds_many :tweets
-	
-    #Define User fields
+
+These are the basic user fields: 
+
     field :id_str,                             type: String
     field :handle,                             type: String
     field :account_created,                    type: Time

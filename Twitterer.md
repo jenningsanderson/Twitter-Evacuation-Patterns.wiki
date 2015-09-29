@@ -10,7 +10,7 @@ The Twitterer class starts like this:
     field :handle,                             type: String
     field :account_created,                    type: Time
 
-  # field :issue,                              type: Integer #A flag for keeping track of processing -- in Mongo
+    # field :issue,                            type: Integer #A flag for keeping track of processing -- in Mongo
     field :flag,                               type: Integer, default: -1
 
     field :cluster_locations,                  type: Hash, default: {}

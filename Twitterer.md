@@ -23,4 +23,7 @@ The Twitterer class starts like this:
     field :secondary,                          type: String, default: nil
 
     field :tweet_count,                        type: Integer, default: -1
+
     field :two_week_prior_clusters,            type: Array
+
+This is an array of cluster keys sorted by their t-scores (t-scores need to be normalized) for the two weeks before landfall. We can use this entry to define a base cluster for a user.

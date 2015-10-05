@@ -1,0 +1,2 @@
+###October 4, 2015
+I have spent a lot of time trying to figure out thresholds, but I'm thinking this is a waste now -- perhaps instead start somewhere in the 'meat' of the data and not worry about the users with TONS of tweets and the users with FEW tweets yet. Instead, perfect the algorithm on the meatier users. For this reason, I am re-clustering the tweets with new parameters (see the clustering page)
